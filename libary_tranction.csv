@@ -1,0 +1,31 @@
+Transaction ID,Date,User ID,Book Title,Genre,Borrowing Duration (Days)
+T001,2025-01-05,U001,The Great Gatsby,Fiction,7
+T002,2025-01-06,U002,Atomic Habits,Self-Help,14
+T003,2025-01-07,U003,Harry Potter and the Sorcerer's Stone,Fantasy,10
+T004,2025-01-08,U004,The Alchemist,Adventure,12
+T005,2025-01-09,U005,Rich Dad Poor Dad,Finance,14
+T006,2025-01-10,U001,To Kill a Mockingbird,Fiction,7
+T007,2025-01-11,U006,The Power of Now,Self-Help,10
+T008,2025-01-12,U007,The Hobbit,Fantasy,15
+T009,2025-01-13,U008,Ikigai,Philosophy,7
+T010,2025-01-14,U009,The Psychology of Money,Finance,14
+T011,2025-01-15,U010,1984,Science Fiction,12
+T012,2025-01-16,U002,Think and Grow Rich,Finance,10
+T013,2025-01-17,U003,The Book Thief,Historical Fiction,14
+T014,2025-01-18,U004,The Da Vinci Code,Mystery,7
+T015,2025-01-19,U005,Deep Work,Productivity,10
+T016,2025-01-20,U006,Pride and Prejudice,Romance,12
+T017,2025-01-21,U007,The Silent Patient,Thriller,7
+T018,2025-01-22,U008,Sapiens,History,15
+T019,2025-01-23,U009,The Subtle Art of Not Giving a F*ck,Self-Help,14
+T020,2025-01-24,U010,Dune,Science Fiction,12
+T021,2025-01-25,U001,The Catcher in the Rye,Fiction,10
+T022,2025-01-26,U002,The 5 AM Club,Self-Help,7
+T023,2025-01-27,U003,The Lord of the Rings,Fantasy,15
+T024,2025-01-28,U004,Murder on the Orient Express,Mystery,10
+T025,2025-01-29,U005,The Intelligent Investor,Finance,14
+T026,2025-01-30,U006,Jane Eyre,Romance,12
+T027,2025-02-01,U007,Gone Girl,Thriller,7
+T028,2025-02-02,U008,A Brief History of Time,Science,14
+T029,2025-02-03,U009,The Midnight Library,Fiction,10
+T030,2025-02-04,U010,Start With Why,Business,7
